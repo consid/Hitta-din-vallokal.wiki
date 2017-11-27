@@ -1,0 +1,1 @@
+[Systemöversikt](https://github.com/consid/rosta-stockholm/wiki/System%C3%B6versikt)
