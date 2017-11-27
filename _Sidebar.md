@@ -1,1 +1,1 @@
-[Systemöversikt](https://github.com/consid/rosta-stockholm/wiki/System%C3%B6versikt)
+[Systemöversikt](https://github.com/consid/Hitta-din-vallokal/wiki/System%C3%B6versikt)
