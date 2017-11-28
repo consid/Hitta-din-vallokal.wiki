@@ -9,7 +9,7 @@ Data över alla folkbokföringsadresser och vilka fastigheter dessa adresser fin
 *Fastigheter och valdistrikt*  
 Data över alla fastigheter och vilka valdistrikt dessa fastigheter tillhör.
 
-*Vallokaler för valdagen*
+*Vallokaler för valdagen*  
 Data för vallokalerna för röstning på valdagen innehållande lokalernas namn, adresser och vilka valdistrikt de gäller för. Denna fil har tagits fram av Valnämnden och Valmyndigheten.
 
 *Lokaler för förtidsröstning*  
