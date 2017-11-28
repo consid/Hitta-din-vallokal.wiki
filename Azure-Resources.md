@@ -8,3 +8,4 @@ AdressValdistrikt : Folkbokföringsadresser kopplade till valdistrikt
 VallokalerValdagen : Vallokaler på valdagen med adresser, valdistrikt och geografisk position    
 LokalerFortid : Lokaler för förtidsröstning med adresser, geografisk position och öppettider   
 
+![Storage](https://github.com/consid/Hitta-din-vallokal/blob/master/Documentation/Images/AzureImage1.png)
