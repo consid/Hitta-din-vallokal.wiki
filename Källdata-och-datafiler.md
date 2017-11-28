@@ -19,7 +19,7 @@ Data för röstningslokalerna för förtidsröstning innehållande lokalernas na
 Röstningslokalerna för förtidsröstning har öppet ca. 3 veckor innan valdagen. Vallokalerna har olika öppettider och dessa tider kan visas i applikationen när man valt en vallokal. Valnämnden har tagit fram en fil över vilka öppettider som gäller för varje lokal.
 
 **PROCESSA KÄLLDATAFILERNA**  
-**Folkbokföringsadresser och valdistrikt**
+**Folkbokföringsadresser och valdistrikt**  
 För att få fram den datafil som ska användas för sökningar där en folkbokföringsadress ger ett valdistrikt behöver källdatafilerna med folkbokföringsadresser, fastigheter och valdistrikt slås ihop. Detta gäller alltså filerna beskrivna under Folkbokföringsadresser och Fastigheter och valdistrikt ovan. 
 
 Källdatafilerna är på excel-format och sammanslagningen görs via ett specialgjort exceldokument som innehåller en ”Query” mot källdatadokumenten. Detta dokumentet har de kolumner som behövs för att en uppladdning till Azure ska gå bra. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. Det är alltså csv-filen som sedan laddas upp till Azure storage. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )
@@ -30,7 +30,6 @@ rosta-stockholm\Grunddata.Processing\AdressValdistriktMerge
 Den slutliga csv-filen laddas upp till storage resursen rostastockholmdata som AdressValdistrikt
 
 **Vallokaler för valdagen**
-
 Datafilen för vallokalerna på valdagen ska innehålla geografiska koordinater. Adresserna från källdatan kan innehålla information som gör det svårt för Google maps att tolka, därför läggs även ”rena” adresser till i datan för att de ska fungera bra att använda vid sökning mot Google maps. För att ta fram denna datafil behöver källdatafilen som beskrivs under Vallokaler för valdagen processas av ett specialskrivet program. Innan programmet körs måste man se till att sökvägar till indatafilen (källdatafilen) och utdatafilen är satta i programmets App.config. Observera att namnsättningen på kolumnerna är viktiga, dessa måste följa den namnsättning som exempelfilerna i git har. Programmet skapar inte själva utdatafilen utan en tom utdatafil (med kolumnrubriker men ingen data) ska läggas på plats innan man startar programmet. Programmet fyller sedan utdatafilen med data.
 
 Efter att programmet fyllt utdatafilen kontrolleras att alla vallokaler fått geografiska positioner, saknas positioner så loggas ett meddelande i fälten för longitud och latitud i utdatafilen. I så fall måste adressinformationen i indatafilen kontrolleras och man får göra en ny körning. Efter detta tar man en kopia på utdatafilen och lägger till kolumnen PartitonKey med tillhörande fältformel samt byter namn på Valdistrikt_id till RowKey (se exempelfil på git). Dessa ändringar görs för att sökningarna ska fungera bra i Azure. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )  
