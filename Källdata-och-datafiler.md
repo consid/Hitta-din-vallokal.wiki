@@ -35,8 +35,7 @@ Datafilen för vallokalerna på valdagen ska innehålla geografiska koordinater.
 
 Efter att programmet fyllt utdatafilen kontrolleras att alla vallokaler fått geografiska positioner, saknas positioner så loggas ett meddelande i fälten för longitud och latitud i utdatafilen. I så fall måste adressinformationen i indatafilen kontrolleras och man får göra en ny körning. Efter detta tar man en kopia på utdatafilen och lägger till kolumnen PartitonKey med tillhörande fältformel samt byter namn på Valdistrikt_id till RowKey (se exempelfil på git). Dessa ändringar görs för att sökningarna ska fungera bra i Azure. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )  
 
-Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på nedan mapp i Git
-rosta-stockholm\Grunddata.Processing\ValdagGeoCodeApp\ExcelFiles
+Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing
 
 Den slutliga csv-filen laddas upp till storageresursen rostastockholmdata som VallokalerValdagen
 
