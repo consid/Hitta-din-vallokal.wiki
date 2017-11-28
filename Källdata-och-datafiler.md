@@ -1,7 +1,9 @@
 **INLEDNING**  
+
 Datafiler från ett antal olika källor behövs för att få applikationen att fungera. Datafiler har inhämtats från Valnämnden, Valmyndigheten, Stadsbyggnadskontoret och Sweco för att få fram den data som krävs för att applikationen ska fungera. Dessa datafiler processas i ett antal steg för att få fram nya datafiler som har rätt innehåll och format för att kunna laddas upp och lagras i Azure Storage. Nedan beskrivs de datafiler som behövs och processen för att omvandla dem och få en fungerande applikation.
 
 **KÄLLDATAFILER**  
+
 **Folkbokföringsadresser** 
 Data över alla folkbokföringsadresser och vilka fastigheter dessa adresser finns på.
 
@@ -18,6 +20,7 @@ Data för röstningslokalerna för förtidsröstning innehållande lokalernas na
 Röstningslokalerna för förtidsröstning har öppet ca. 3 veckor innan valdagen. Vallokalerna har olika öppettider och dessa tider kan visas i applikationen när man valt en vallokal. Valnämnden har tagit fram en fil över vilka öppettider som gäller för varje lokal.
 
 **PROCESSA KÄLLDATAFILERNA**  
+
 **Folkbokföringsadresser och valdistrikt**  
 För att få fram den datafil som ska användas för sökningar där en folkbokföringsadress ger ett valdistrikt behöver källdatafilerna med folkbokföringsadresser, fastigheter och valdistrikt slås ihop. Detta gäller alltså filerna beskrivna under Folkbokföringsadresser och Fastigheter och valdistrikt ovan. 
 
