@@ -20,3 +20,11 @@ Röstningslokalerna för förtidsröstning har öppet ca. 3 veckor innan valdage
 
 **Processa källdatafilerna**  
 *Folkbokföringsadresser och valdistrikt*
+För att få fram den datafil som ska användas för sökningar där en folkbokföringsadress ger ett valdistrikt behöver källdatafilerna med folkbokföringsadresser, fastigheter och valdistrikt slås ihop. Detta gäller alltså filerna beskrivna under Folkbokföringsadresser och Fastigheter och valdistrikt ovan. 
+
+Källdatafilerna är på excel-format och sammanslagningen görs via ett specialgjort exceldokument som innehåller en ”Query” mot källdatadokumenten. Detta dokumentet har de kolumner som behövs för att en uppladdning till Azure ska gå bra. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. Det är alltså csv-filen som sedan laddas upp till Azure storage. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )
+
+Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på nedan mapp i Git :
+rosta-stockholm\Grunddata.Processing\AdressValdistriktMerge
+
+Den slutliga csv-filen laddas upp till storage resursen rostastockholmdata som AdressValdistrikt
