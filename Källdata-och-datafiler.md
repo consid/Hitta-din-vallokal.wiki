@@ -6,5 +6,5 @@ Datafiler från ett antal olika källor behövs för att få applikationen att f
 *Folkbokföringsadresser*  
 Data över alla folkbokföringsadresser och vilka fastigheter dessa adresser finns på.
 
-*Fastigheter och valdistrikt*
+*Fastigheter och valdistrikt*  
 Data över alla fastigheter och vilka valdistrikt dessa fastigheter tillhör.
