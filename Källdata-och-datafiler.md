@@ -17,3 +17,6 @@ Data för röstningslokalerna för förtidsröstning innehållande lokalernas na
 
 *Öppettider för förtidsröstning*  
 Röstningslokalerna för förtidsröstning har öppet ca. 3 veckor innan valdagen. Vallokalerna har olika öppettider och dessa tider kan visas i applikationen när man valt en vallokal. Valnämnden har tagit fram en fil över vilka öppettider som gäller för varje lokal.
+
+**Processa källdatafilerna**  
+*Folkbokföringsadresser och valdistrikt*
