@@ -1,3 +1,5 @@
+**DESIGN OCH ANVÄNDNING**  
+
 **Design**  
 Applikationen följer Stockholms stads styleguide för webapplikationer ( http://styleguide-etjanst.stockholm.se ) . Webapplikationen är responsiv och kan användas från en desktop, surfplatta eller smartphone. 
 
@@ -6,6 +8,8 @@ Applikationen används för att hitta röstmottagningsställen för förtidsrös
 
 **Sökteknik och respons till användaren**  
 Applikationen ger en snabb respons till användaren och är enkel att använda. Söker man förtidslokaler presenteras användarens egna position samt ett antal närliggande lokaler och man kan enkelt zooma i kartan för att leta efter fler lokaler. Vid sökning efter vallokal på valdagen skriver användaren sin folkbokföringsadress i en sökruta och applikationen genomför autocomplete sökningar vilket gör att det hela tiden presenteras adressförslag allteftersom användaren skriver sin adress. När användaren ser sin adress bland förslagen och den väljs så visas användarens befintliga position och den vallokal som folkbokföringsadressen tillhör.
+
+**KONSTRUKTION OCH TEKNIKER**  
 
 **Web tekniker**  
 Lösningen bygger på moderna och standardiserade metoder för HTML5-, JavaScript- och CSS- implementationer. Applikationen är responsiv för att kunna köras på olika plattformar. Webapplikationen deployas till storage resursen rostastockholmab95f på Azure plattformen.
