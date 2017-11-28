@@ -26,8 +26,7 @@ För att få fram den datafil som ska användas för sökningar där en folkbokf
 
 Källdatafilerna är på excel-format och sammanslagningen görs via ett specialgjort exceldokument som innehåller en ”Query” mot källdatadokumenten. Detta dokumentet har de kolumner som behövs för att en uppladdning till Azure ska gå bra. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. Det är alltså csv-filen som sedan laddas upp till Azure storage. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )
 
-Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på nedan mapp i Git :
-rosta-stockholm\Grunddata.Processing\AdressValdistriktMerge
+Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing
 
 Den slutliga csv-filen laddas upp till storage resursen rostastockholmdata som AdressValdistrikt
 
