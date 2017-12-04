@@ -16,7 +16,7 @@ Storageresurs som innehåller samtliga filer tillhörande webapplikationen. Vid 
 
 ![Storage2](https://github.com/consid/Hitta-din-vallokal/blob/master/Documentation/Images/AzureResourceImage2.png)
 
-**Resource rosta-stockholm-api**  
+**Resource api**  
 
 Azure functions resurs som innehåller de funktioner applikationen anropar för att göra sökningar i datan. Vid förändringar i dessa funktioner görs alltså deploy till denna resurs. Dessa deployer görs direkt från Visual Studio 2017.
 
