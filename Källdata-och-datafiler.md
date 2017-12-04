@@ -53,7 +53,7 @@ rosta-stockholm\Grunddata.Processing\FortidGeoCodeApp\ExcelFiles
 rosta-stockholm\Grunddata.Processing\FortidsOppettiderApp\ExcelFiles
 rosta-stockholm\Grunddata.Processing\FortidGeoOppettiderMerge
 
-Den slutliga csv-filen laddas upp till storageresursen rostastockholmdata som VallokalerFortid
+Den slutliga csv-filen laddas upp till storageresursen rostastockholmdata som LokalerFortid
 
 
 
