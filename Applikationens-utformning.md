@@ -12,7 +12,7 @@ Sida som visar vilken vallokal och vilket valdistrikt som gäller för aktuell f
 
 ![Vallokal](https://github.com/consid/Hitta-din-vallokal/blob/master/Documentation/Images/ApplicationImage3.png)
 
-**Förtidsröstning**
+**Förtidsröstning**  
 Väljer användaren förtidsröstning så visas en sida med en karta över de röstningslokaler som finns tillgängliga för förtidsröstning i Stockholms stad. Man ser de lokaler som ligger närmast den position användaren befinner sig men det går att zooma i kartan om man vill se fler lokaler. Väljer man en lokal på kartan så visas lokalens namn, adress och öppettid. Man kan även få ytterligare hjälp att hitta lokalen genom att klicka på ”Hitta hit”. Det går även att ta fram en lista över alla öppettider som gäller för aktuell lokal fram till valdagen genom att klicka på ”Fler öppettider”
 
 ![Fortidsrostning](https://github.com/consid/Hitta-din-vallokal/blob/master/Documentation/Images/ApplicationImage4.png)
