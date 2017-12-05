@@ -48,12 +48,9 @@ Efter detta måste även källdatafilen för öppettiderna processas för att sk
 
 När både lokalerna och öppettiderna är processade ska dessa utdatafiler slås ihop till en gemensam datafil. Datafilerna är på excel-format och sammanslagningen görs via ett specialgjort exceldokument som innehåller en ”Query” mot de processade dokumenten. Det dokumentet har de kolumner som behövs för att en uppladdning till Azure ska gå bra. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. Det är alltså csv-filen som sedan laddas upp till Azure storage. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )
 
-Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på nedan mappar i Git :
-rosta-stockholm\Grunddata.Processing\FortidGeoCodeApp\ExcelFiles
-rosta-stockholm\Grunddata.Processing\FortidsOppettiderApp\ExcelFiles
-rosta-stockholm\Grunddata.Processing\FortidGeoOppettiderMerge
+Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på nedan mappar :  
+https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing/FortidGeoCodeApp/ExcelFiles
+https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing/FortidsOppettiderApp/ExcelFiles
+https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing/FortidGeoOppettiderMerge
 
 Den slutliga csv-filen laddas upp till storageresursen rostastockholmdata som LokalerFortid
-
-
-
