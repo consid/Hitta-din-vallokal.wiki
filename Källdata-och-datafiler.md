@@ -26,7 +26,7 @@ För att få fram den datafil som ska användas för sökningar där en folkbokf
 
 Källdatafilerna är på excel-format och sammanslagningen görs via ett specialgjort exceldokument som innehåller en ”Query” mot källdatadokumenten. Detta dokumentet har de kolumner som behövs för att en uppladdning till Azure ska gå bra. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. Det är alltså csv-filen som sedan laddas upp till Azure storage. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )
 
-Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing
+Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på https://github.com/consid/Hitta-din-vallokal/tree/master/Grunddata.Processing
 
 Den slutliga csv-filen laddas upp till storage resursen rostastockholmdata som AdressValdistrikt
 
@@ -35,7 +35,7 @@ Datafilen för vallokalerna på valdagen ska innehålla geografiska koordinater.
 
 Efter att programmet fyllt utdatafilen kontrolleras att alla vallokaler fått geografiska positioner, saknas positioner så loggas ett meddelande i fälten för longitud och latitud i utdatafilen. I så fall måste adressinformationen i indatafilen kontrolleras och man får göra en ny körning. Efter detta tar man en kopia på utdatafilen och lägger till kolumnen PartitonKey med tillhörande fältformel samt byter namn på Valdistrikt_id till RowKey (se exempelfil på git). Dessa ändringar görs för att sökningarna ska fungera bra i Azure. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )  
 
-Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing
+Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på https://github.com/consid/Hitta-din-vallokal/tree/master/Grunddata.Processing
 
 Den slutliga csv-filen laddas upp till storageresursen rostastockholmdata som VallokalerValdagen
 
@@ -49,8 +49,8 @@ Efter detta måste även källdatafilen för öppettiderna processas för att sk
 När både lokalerna och öppettiderna är processade ska dessa utdatafiler slås ihop till en gemensam datafil. Datafilerna är på excel-format och sammanslagningen görs via ett specialgjort exceldokument som innehåller en ”Query” mot de processade dokumenten. Det dokumentet har de kolumner som behövs för att en uppladdning till Azure ska gå bra. Innan uppladdning skapas en csv-fil via Excels funktion att spara på csv format. Det är alltså csv-filen som sedan laddas upp till Azure storage. För att uppladdningen ska gå bra måste dessutom fältavskiljaren i csv-filen vara ett kommatecken ( , )
 
 Exempel på hur in- och utdatafiler ska se ut för de filer som används av processprogrammet finns på nedan mappar :  
-https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing/FortidGeoCodeApp/ExcelFiles
-https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing/FortidsOppettiderApp/ExcelFiles
-https://github.com/consid/Hitta-din-vallokal/tree/master/Grundata.Processing/FortidGeoOppettiderMerge
+https://github.com/consid/Hitta-din-vallokal/tree/master/Grunddata.Processing/FortidGeoCodeApp/ExcelFiles
+https://github.com/consid/Hitta-din-vallokal/tree/master/Grunddata.Processing/FortidsOppettiderApp/ExcelFiles
+https://github.com/consid/Hitta-din-vallokal/tree/master/Grunddata.Processing/FortidGeoOppettiderMerge
 
 Den slutliga csv-filen laddas upp till storageresursen rostastockholmdata som LokalerFortid
